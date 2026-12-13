@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>青山绿水 · 福大环境与安全工程学院</title>
+<title>青山绿水 · 福大环境与安全工程学院</title><title>青山绿水 · 福州大学环境与安全工程学院</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#0a1f14;color:#e8f5ee;overflow-x:hidden}
@@ -183,10 +183,10 @@ body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;backgr
     <div class="result">
       <div class="score-ring">
         <svg width="150" height="150">
-          <circle class="bg" cx="75" cy="75" r="64"></circle>
+          <circle class="bg" cx="75" cy="75" r="64"></circle><圆圈类="背景"中心"75"半径"64"></
           <circle class="fg" id="ring" cx="75" cy="75" r="64" stroke-dasharray="402" stroke-dashoffset="402"></circle>
         </svg>
-        <div class="val"><b id="finalScore">0</b><span>SCORE</span></div>
+        <div class="val"><b id="finalScore">0</b><span>SCORE</span></div><div class="val"><b id="finalScore">0</b><span>分数</span></div>
       </div>
       <div class="badge" id="finalBadge"></div>
       <p id="finalMsg"></p>
@@ -200,7 +200,7 @@ body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;backgr
     <p>环境工程是一门关于归还的学科——把清澈归还给河流，把洁净归还给天空，把绿色归还给山川，把健康归还给每一个人。</p>
     <p style="margin-top:14px">福州大学环境与安全工程学院，愿与每一位关心这片土地的人同行。也欢迎更多有志青年加入我们，一起把论文写在八闽大地上，写在祖国的绿水青山之间。</p>
     <div class="slogan">青山常在 · 绿水长流</div>
-    <a class="btn-link" href="https://hjxy.fzu.edu.cn/" target="_blank">访问学院官网 →</a>
+    <a class类类="btn-link" href="https://es.fzu.edu.cn/" target目标目标目标目标目标目标目标目标目标目标目标目标目标目标目标目标目标目标目标目标="_blank">访问学院官网 →</a>
   </div>
 </div>
 
@@ -211,8 +211,8 @@ body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;backgr
 
 <script>
 var cur=0,total=8;
-function show(n){
-  var ps=document.querySelectorAll('.page');
+function show(n){函数 显示(n){函数 显示(n){函数显示(n){
+  var ps=document.querySelectorAll('.page');变量 页面们=文档.查询选择器所有('.page');
   for(var i=0;i<ps.length;i++){ps[i].classList.toggle('active',i===n);}
   document.getElementById('btnPrev').disabled=(n===0);
   document.getElementById('btnNext').textContent=(n===total-1)?'重新开始':'下一页';
@@ -220,9 +220,9 @@ function show(n){
   window.scrollTo(0,0);
 }
 function go(d){
-  if(d>0&&cur===total-1){cur=0;show(0);return;}
+  if(d>0&&cur===total-1){cur=0;show(0);return;}如果(d>0&&cur===total-1){cur=0;显示(0);返回;}
   var n=cur+d;
-  if(n<0||n>=total)return;
+  if(n<0||n>=total)return;如果(n<0||>=总量)返回;
   cur=n;show(cur);
 }
 show(0);
@@ -274,7 +274,7 @@ function pick(i,el){
     if(qi<Q.length-1){qi++;renderQ();}else{finish();}
   },1800);
 }
-function finish(){
+function finish(){函数 完成(){
   document.getElementById('quizBox').style.display='none';
   document.getElementById('resultBox').style.display='block';
   document.getElementById('finalScore').textContent=score;
